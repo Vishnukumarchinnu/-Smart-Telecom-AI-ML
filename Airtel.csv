@@ -1,0 +1,106 @@
+Customer_ID,Customer_Name,Age,Gender,State,City,Mobile_Number,Plan_Name,Plan_Price,Data_GB_Per_Day,Validity_Days,Recharge_Date,Payment_Mode,Customer_Type,Monthly_Recharge_Count,Total_Recharge_Amount,Customer_Status
+AT1001,Priya Raj,19,Female,Tamil Nadu,Vellore,9276804025,Airtel 199,199,2,28,4/12/2026,Cash,Postpaid,4,796,Active
+AT1002,Manoj Kumar,28,Male,Tamil Nadu,Dindigul,9227133320,Airtel 839,839,2,84,3/5/2026,Net Banking,Prepaid,5,4195,Active
+AT1003,Aravind Babu,54,Male,Tamil Nadu,Madurai,9022021263,Airtel 599,599,3,56,7/1/2026,Credit Card,Postpaid,2,1198,Active
+AT1004,Ravi Devi,33,Male,Tamil Nadu,Namakkal,9396568720,Airtel 599,599,3,56,7/25/2026,Debit Card,Prepaid,4,2396,Inactive
+AT1005,Santhosh Babu,31,Male,Tamil Nadu,Kanchipuram,9861175745,Airtel 599,599,3,56,4/23/2026,Credit Card,Postpaid,2,1198,Active
+AT1006,Swetha Raj,27,Female,Tamil Nadu,Karur,9535425961,Airtel 499,499,3,28,6/24/2026,UPI,Postpaid,7,3493,Active
+AT1007,Arun Shankar,50,Male,Tamil Nadu,Villupuram,9982661757,Airtel 199,199,2,28,6/15/2026,Net Banking,Prepaid,2,398,Inactive
+AT1007,Ram,21,Male,Tamil Nadu,Salem,6374858574,Airtel 199,199,2,28,7/2/2026,Credit Card,Prepaid,3,597,Active
+AT1008,Nandhini Shankar,33,Female,Tamil Nadu,Vellore,9890407714,Airtel 349,349,2.5,28,5/16/2026,Cash,Postpaid,4,1396,Inactive
+AT1009,Deepa Prasad,37,Female,Tamil Nadu,Tirunelveli,9451235220,Airtel 199,199,2,28,4/28/2026,UPI,Prepaid,6,1194,Active
+AT1010,Surya Shankar,60,Male,Tamil Nadu,Erode,9578524406,Airtel 599,599,3,56,8/5/2026,Net Banking,Postpaid,1,599,Active
+AT1011,Priya Raj,21,Female,Tamil Nadu,Dindigul,9811511480,Airtel 299,299,1.5,28,1/26/2026,Cash,Prepaid,2,598,Inactive
+AT1012,Swetha Prasad,28,Female,Tamil Nadu,Cuddalore,9489103972,Airtel 839,839,2,84,3/21/2026,Credit Card,Postpaid,4,3356,Inactive
+AT1013,Santhosh Devi,21,Male,Tamil Nadu,Coimbatore,9049505800,Airtel 399,399,3,28,7/26/2026,UPI,Prepaid,1,399,Active
+AT1013,Arun,35,Male,Tamil Nadu,Salem,6374858556,Airtel 199,199,2,28,9/2/2026,Credit Card,Prepaid,3,597,Active
+AT1014,Bala Rani,54,Female,Tamil Nadu,Thoothukudi,9272362370,Airtel 839,839,2,84,2/21/2026,UPI,Prepaid,5,4195,Active
+AT1015,Naveen Raj,33,Male,Tamil Nadu,Thanjavur,9187696082,Airtel 299,299,1.5,28,3/10/2026,Debit Card,Prepaid,2,598,Active
+AT1016,Prakash Shankar,36,Male,Tamil Nadu,Dindigul,9262498042,Airtel 199,199,2,28,6/20/2026,Credit Card,Postpaid,3,597,Active
+AT1017,Rahul Muthu,53,Male,Tamil Nadu,Salem,9089585113,Airtel 199,199,2,28,7/3/2026,Credit Card,Prepaid,2,398,Active
+AT1018,Rahul Muthu,57,Male,Tamil Nadu,Vellore,9898807398,Airtel 399,399,3,28,5/17/2026,Credit Card,Prepaid,7,2793,Inactive
+AT1019,Swetha Krishnan,32,Male,Tamil Nadu,Namakkal,9388263207,Airtel 599,599,3,56,9/18/2026,Net Banking,Postpaid,1,599,Active
+AT1020,Manoj Selvam,55,Male,Tamil Nadu,Coimbatore,9147365352,Airtel 719,719,1.5,84,1/1/2026,Cash,Prepaid,6,4314,Active
+AT1021,Divya Babu,57,Female,Tamil Nadu,Salem,9733442149,Airtel 349,349,2.5,28,6/4/2026,Net Banking,Prepaid,5,1745,Active
+AT1022,Bala Rani,56,Female,Tamil Nadu,Namakkal,9465797626,Airtel 599,599,3,56,2/17/2026,Credit Card,Postpaid,4,2396,Active
+AT1023,Prakash Kumar,20,Male,Tamil Nadu,Cuddalore,9674857331,Airtel 199,199,2,28,2/24/2026,Net Banking,Prepaid,3,597,Active
+AT1024,Kavya Devi,47,Female,Tamil Nadu,Hosur,9284869598,Airtel 719,719,1.5,84,8/17/2026,Credit Card,Postpaid,8,5752,Active
+AT1025,Surya Shankar,51,Male,Tamil Nadu,Vellore,9202235126,Airtel 399,399,3,28,2/2/2026,Net Banking,Postpaid,6,2394,Active
+AT1026,Bala Kumar,31,Male,Tamil Nadu,Kanchipuram,9956873037,Airtel 719,719,1.5,84,4/23/2026,Net Banking,Prepaid,5,3595,Active
+AT1027,Arun Muthu,39,Male,Tamil Nadu,Tiruppur,9899595604,Airtel 839,839,2,84,4/4/2026,UPI,Postpaid,7,5873,Active
+AT1028,Raj,34,Male,Tamil Nadu,Chennai,6374858536,Airtel 199,199,2,28,1/2/2026,Credit Card,Prepaid,3,597,Active
+AT1028,Vignesh Babu,39,Male,Tamil Nadu,Thoothukudi,9782005936,Airtel 199,199,2,28,1/16/2026,Credit Card,Prepaid,1,199,Active
+AT1029,Surya Selvam,48,Male,Tamil Nadu,Nagercoil,9942369771,Airtel 499,499,3,28,2/25/2026,Cash,Prepaid,5,2495,Active
+AT1030,Keerthana Muthu,43,Female,Tamil Nadu,Madurai,9582636875,Airtel 199,199,2,28,6/27/2026,Cash,Postpaid,6,1194,Active
+AT1031,Priya Babu,18,Female,Tamil Nadu,Cuddalore,9196874792,Airtel 839,839,2,84,8/27/2026,Net Banking,Postpaid,6,5034,Inactive
+AT1032,Pooja Raj,35,Female,Tamil Nadu,Vellore,9756343432,Airtel 499,499,3,28,5/22/2026,Cash,Prepaid,4,1996,Active
+AT1033,Anitha Muthu,49,Female,Tamil Nadu,Cuddalore,9647026354,Airtel 599,599,3,56,8/6/2026,Cash,Postpaid,6,3594,Active
+AT1034,Manoj Shankar,34,Male,Tamil Nadu,Salem,9737961725,Airtel 499,499,3,28,2/21/2026,Credit Card,Postpaid,4,1996,Active
+AT1035,Ajith Kumar,52,Male,Tamil Nadu,Thoothukudi,9002967102,Airtel 839,839,2,84,8/14/2026,Debit Card,Prepaid,1,839,Active
+AT1036,Swetha Krishnan,25,Female,Tamil Nadu,Kanchipuram,9456189025,Airtel 719,719,1.5,84,4/26/2026,Cash,Postpaid,8,5752,Inactive
+AT1037,Ajith Rani,45,Male,Tamil Nadu,Nagercoil,9667922611,Airtel 299,299,1.5,28,3/22/2026,UPI,Postpaid,8,2392,Active
+AT1038,Sathish Shankar,20,Male,Tamil Nadu,Thanjavur,9774697669,Airtel 719,719,1.5,84,2/28/2026,Cash,Prepaid,3,2157,Inactive
+AT1039,Pooja Selvam,22,Female,Tamil Nadu,Tiruppur,9758944342,Airtel 839,839,2,84,8/13/2026,UPI,Prepaid,7,5873,Active
+AT1040,Aravind Shankar,19,Male,Tamil Nadu,Vellore,9985996207,Airtel 839,839,2,84,8/15/2026,Debit Card,Prepaid,7,5873,Active
+AT1041,Sathish Raj,48,Male,Tamil Nadu,Karur,9368362985,Airtel 839,839,2,84,2/15/2026,Debit Card,Postpaid,6,5034,Active
+AT1042,Deepa Muthu,50,Female,Tamil Nadu,Hosur,9405644021,Airtel 499,499,3,28,8/13/2026,Net Banking,Prepaid,1,499,Inactive
+AT1043,Aravind Prasad,28,Male,Tamil Nadu,Hosur,9042819619,Airtel 499,499,3,28,9/18/2026,Debit Card,Postpaid,8,3992,Inactive
+AT1044,Surya Krishnan,53,Male,Tamil Nadu,Kanchipuram,9157107837,Airtel 499,499,3,28,1/2/2026,Debit Card,Postpaid,8,3992,Inactive
+AT1045,Vignesh Devi,48,Male,Tamil Nadu,Dindigul,9554316527,Airtel 199,199,2,28,6/12/2026,Net Banking,Postpaid,7,1393,Inactive
+AT1046,Meena Selvam,49,Female,Tamil Nadu,Tiruchirappalli,9558845474,Airtel 349,349,2.5,28,2/8/2026,Net Banking,Postpaid,6,2094,Active
+AT1047,Mohan Raj,39,Male,Tamil Nadu,Dindigul,9684562622,Airtel 299,299,1.5,28,8/11/2026,UPI,Prepaid,8,2392,Active
+AT1048,Ajith Kumar,20,Male,Tamil Nadu,Coimbatore,9231557108,Airtel 399,399,3,28,9/12/2026,Cash,Prepaid,4,1596,Active
+AT1049,Manoj Krishnan,34,Male,Tamil Nadu,Namakkal,9961435642,Airtel 499,499,3,28,4/12/2026,Net Banking,Postpaid,2,998,Active
+AT1050,Santhosh Babu,54,Male,Tamil Nadu,Thanjavur,9083087997,Airtel 499,499,3,28,4/28/2026,Cash,Postpaid,4,1996,Active
+AT1051,Aravind Shankar,60,Male,Tamil Nadu,Salem,9963457027,Airtel 349,349,2.5,28,4/13/2026,Credit Card,Postpaid,5,1745,Active
+AT1052,Manoj Krishnan,36,Male,Tamil Nadu,Salem,9407266385,Airtel 299,299,1.5,28,7/22/2026,UPI,Postpaid,2,598,Active
+AT1053,Divya Shankar,55,Female,Tamil Nadu,Tirunelveli,9120859208,Airtel 499,499,3,28,7/29/2026,UPI,Prepaid,1,499,Inactive
+AT1054,Ajith Krishnan,25,Male,Tamil Nadu,Vellore,9814679471,Airtel 719,719,1.5,84,2/20/2026,Net Banking,Postpaid,5,3595,Active
+AT1055,Naveen Prasad,46,Male,Tamil Nadu,Vellore,9806593311,Airtel 839,839,2,84,2/16/2026,Credit Card,Prepaid,1,839,Active
+AT1056,Ragu,27,Male,Tamil Nadu,Chennai,6374858585,Airtel 199,199,2,28,6/2/2026,Credit Card,Prepaid,3,597,Active
+AT1056,Surya Selvam,54,Male,Tamil Nadu,Madurai,9855827752,Airtel 349,349,2.5,28,3/8/2026,Cash,Postpaid,3,1047,Active
+AT1057,Swetha Kumar,26,Female,Tamil Nadu,Tirunelveli,9723107574,Airtel 599,599,3,56,9/20/2026,Cash,Prepaid,8,4792,Active
+AT1058,Aravind Kumar,60,Male,Tamil Nadu,Namakkal,9609841748,Airtel 599,599,3,56,3/17/2026,UPI,Prepaid,5,2995,Active
+AT1059,Santhosh Devi,38,Male,Tamil Nadu,Sivakasi,9546078677,Airtel 399,399,3,28,8/9/2026,Net Banking,Prepaid,7,2793,Active
+AT1060,Vignesh Muthu,44,Male,Tamil Nadu,Dindigul,9463190800,Airtel 599,599,3,56,3/8/2026,Cash,Prepaid,6,3594,Active
+AT1061,Bala Babu,60,Male,Tamil Nadu,Coimbatore,9963526218,Airtel 599,599,3,56,2/28/2026,Debit Card,Prepaid,7,4193,Active
+AT1062,Deepa Rani,57,Female,Tamil Nadu,Sivakasi,9982173308,Airtel 719,719,1.5,84,2/5/2026,Credit Card,Prepaid,2,1438,Active
+AT1063,Dinesh Muthu,44,Male,Tamil Nadu,Dindigul,9133958170,Airtel 299,299,1.5,28,5/20/2026,Net Banking,Postpaid,8,2392,Active
+AT1064,Bala Shankar,31,Male,Tamil Nadu,Tirunelveli,9426460350,Airtel 499,499,3,28,4/19/2026,Credit Card,Postpaid,5,2495,Active
+AT1064,Ravi,28,Male,Tamil Nadu,Chennai,6374858596,Airtel 199,199,2,28,3/2/2026,Credit Card,Prepaid,3,597,Active
+AT1065,Arun Krishnan,45,Male,Tamil Nadu,Tiruchirappalli,9375880800,Airtel 299,299,1.5,28,6/10/2026,Cash,Postpaid,7,2093,Active
+AT1066,Bala Shankar,25,Female,Tamil Nadu,Chennai,9919463414,Airtel 719,719,1.5,84,2/10/2026,Net Banking,Postpaid,6,4314,Active
+AT1067,Deepa Selvam,22,Female,Tamil Nadu,Villupuram,9593788211,Airtel 349,349,2.5,28,2/8/2026,Credit Card,Postpaid,8,2792,Active
+AT1068,Deepa Rani,46,Female,Tamil Nadu,Dindigul,9104320534,Airtel 199,199,2,28,7/8/2026,Debit Card,Prepaid,2,398,Active
+AT1069,Gokul Muthu,47,Male,Tamil Nadu,Namakkal,9951659488,Airtel 299,299,1.5,28,9/16/2026,Credit Card,Prepaid,4,1196,Active
+AT1070,Vignesh Devi,51,Male,Tamil Nadu,Tirunelveli,9324357600,Airtel 719,719,1.5,84,5/26/2026,Debit Card,Prepaid,6,4314,Active
+AT1071,Divya Selvam,40,Female,Tamil Nadu,Kanchipuram,9170563179,Airtel 299,299,1.5,28,8/5/2026,Cash,Postpaid,1,299,Active
+AT1072,Ravi Prasad,39,Male,Tamil Nadu,Erode,9210817880,Airtel 599,599,3,56,3/9/2026,Cash,Postpaid,3,1797,Active
+AT1073,Pooja Rani,28,Female,Tamil Nadu,Coimbatore,9462427453,Airtel 839,839,2,84,4/10/2026,Debit Card,Postpaid,8,6712,Active
+AT1074,Deepa Muthu,50,Female,Tamil Nadu,Tiruppur,9881268518,Airtel 299,299,1.5,28,5/26/2026,UPI,Prepaid,5,1495,Active
+AT1075,Gokul Selvam,45,Male,Tamil Nadu,Vellore,9889433302,Airtel 599,599,3,56,2/20/2026,Debit Card,Prepaid,3,1797,Active
+AT1076,Keerthana Krishnan,26,Female,Tamil Nadu,Namakkal,9690219647,Airtel 399,399,3,28,6/4/2026,UPI,Prepaid,4,1596,Active
+AT1077,Meena Rani,47,Female,Tamil Nadu,Salem,9845657203,Airtel 719,719,1.5,84,4/6/2026,UPI,Postpaid,2,1438,Inactive
+AT1078,Rahul Devi,50,Male,Tamil Nadu,Kanchipuram,9803373026,Airtel 299,299,1.5,28,6/20/2026,Credit Card,Prepaid,6,1794,Active
+AT1079,Pooja Selvam,47,Female,Tamil Nadu,Tiruppur,9807420109,Airtel 719,719,1.5,84,8/31/2026,Debit Card,Prepaid,4,2876,Active
+AT1080,Swetha Kumar,59,Female,Tamil Nadu,Thoothukudi,9138783944,Airtel 499,499,3,28,2/12/2026,Net Banking,Prepaid,7,3493,Active
+AT1081,Pooja Selvam,52,Female,Tamil Nadu,Dindigul,9132471447,Airtel 599,599,3,56,8/11/2026,Debit Card,Prepaid,2,1198,Active
+AT1082,Mohan Babu,50,Male,Tamil Nadu,Chennai,9167007335,Airtel 349,349,2.5,28,8/19/2026,Debit Card,Postpaid,8,2792,Active
+AT1083,Santhosh Selvam,51,Male,Tamil Nadu,Kanchipuram,9329015917,Airtel 839,839,2,84,4/20/2026,Cash,Postpaid,8,6712,Active
+AT1084,Prakash Raj,46,Male,Tamil Nadu,Namakkal,9989967522,Airtel 349,349,2.5,28,3/31/2026,Debit Card,Prepaid,2,698,Inactive
+AT1085,Meena Selvam,33,Female,Tamil Nadu,Chennai,9354918037,Airtel 839,839,2,84,7/30/2026,Net Banking,Prepaid,3,2517,Inactive
+AT1086,Priya Raj,46,Female,Tamil Nadu,Villupuram,9387619490,Airtel 299,299,1.5,28,3/20/2026,Debit Card,Prepaid,3,897,Active
+AT1087,Kavya Prasad,40,Female,Tamil Nadu,Madurai,9265135519,Airtel 349,349,2.5,28,3/29/2026,Cash,Postpaid,1,349,Active
+AT1088,Arun Raj,20,Male,Tamil Nadu,Erode,9746462948,Airtel 719,719,1.5,84,6/2/2026,Net Banking,Prepaid,1,719,Active
+AT1089,Bala Krishnan,47,Male,Tamil Nadu,Dindigul,9637789135,Airtel 599,599,3,56,5/4/2026,Net Banking,Prepaid,5,2995,Active
+AT1090,Prakash Raj,21,Male,Tamil Nadu,Kanchipuram,9849989711,Airtel 839,839,2,84,9/13/2026,Debit Card,Postpaid,1,839,Active
+AT1091,Mohan Devi,47,Male,Tamil Nadu,Erode,9502586201,Airtel 349,349,2.5,28,5/16/2026,Debit Card,Postpaid,6,2094,Active
+AT1092,Karthik Rani,53,Male,Tamil Nadu,Tirunelveli,9505729619,Airtel 719,719,1.5,84,7/11/2026,Debit Card,Postpaid,3,2157,Active
+AT1093,Gokul Muthu,50,Male,Tamil Nadu,Coimbatore,9078518193,Airtel 719,719,1.5,84,6/3/2026,Cash,Postpaid,8,5752,Active
+AT1094,Ajith Krishnan,19,Male,Tamil Nadu,Dindigul,9695776049,Airtel 399,399,3,28,1/27/2026,Cash,Postpaid,3,1197,Active
+AT1095,Anitha Rani,42,Female,Tamil Nadu,Vellore,9091031647,Airtel 839,839,2,84,2/1/2026,Credit Card,Prepaid,6,5034,Inactive
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
